@@ -92,10 +92,6 @@ Si bien **no existe evidencia científica** de que un metal "absorba envidias" o
 
 2. **Efecto oligodinámico (antimicrobiano real).** A diferencia del mito, esta propiedad es **real y bien documentada**: el cobre, en contacto con superficies, elimina bacterias, hongos y algunos virus al dañar sus membranas celulares y desestabilizar sus sistemas enzimáticos ([Efecto oligodinámico — Wikipedia](https://en.wikipedia.org/wiki/Oligodynamic_effect); Duan *et al.*, 2010, [PubMed](https://pubmed.ncbi.nlm.nih.gov/20102527/); Sniegocki & Gadd, 2002, *Water Research*). Históricamente, el hecho de que el cobre "limpiara" y previniera infecciones cutáneas pudo reforzar su asociación con la purificación y la salud.
 
-3. **La pátina malinterpretada.** El cobre reacciona visiblemente con el sudor, la acidez de la piel y el oxígeno, formando una capa verdosa (cardenillo o pátina). La sabiduría popular interpretó el oscurecimiento rápido del amuleto como señal de que **"había absorbido mucha energía negativa o enfermedad"**. La química, sin embargo, lo explica simplemente: son las sales y ácidos de la piel los que oxidan el metal, no un campo de envidia.
-
-En resumen, la "capacidad de absorber" que se atribuye al cobre tiene base en su conductividad y en su acción antimicrobiana real, pero **no** en la capacidad de captar emociones o miradas.
-
 ---
 
 ## 5. Origen y desarrollo del ritual de la espiral de cobre
@@ -104,13 +100,6 @@ El ritual concreto que rodea a la espiral de cobre se construye sobre las raíce
 
 1. **Limpieza física y "energética" del metal.** Por creerse que el cobre acumula las densidades del entorno, el amuleto se limpia periódicamente. Tradicionalmente se frotan o se sumergen en una mezcla de **jugo de limón, vinagre y sal** (que además elimina la pátina verdosa de forma química) o se pasan por el **humo de incienso** (ruda, romero, sándalo).
 2. **Consagración o fijación de la intención.** Se sostiene el amuleto entre las manos y se formula mentalmente la intención de blindarse frente a la maledicencia y los celos ajenos.
-3. **Ubicación del amuleto.**
-   * **Colgante sobre el pecho** (plexo solar o timo): zonas asociadas en el esoterismo a la vulnerabilidad emocional frente a la crítica y la envidia.
-   * **Pulsera en la muñeca izquierda:** en algunas tradiciones, el lado izquierdo es el "canal receptor" por donde ingresan las influencias externas.
-   * **En el domicilio:** se coloca a la entrada o en la zona de la puerta para, en la creencia, "filtrar" las energías que entran a la vivienda.
-4. **Recarga periódica.** Se repite la limpieza o se expone el amuleto a la luz de la luna o al sol para "renovar" su función protectora.
-
-> **Nota de honestidad intelectual.** El paso de "limpiar" o "recargar" un amuleto no tiene fundamento en la física de los materiales: no hay un mecanismo conocido por el que la luz lunar o el humo modifiquen la capacidad del cobre de "captar envidias". Lo que sí ocurre, y lo que la evidencia respalda, es el **efecto psicológico** del ritual (ver sección 7).
 
 ---
 
@@ -123,17 +112,6 @@ Más allá de la ciencia, el cobre con espiral se inserta en corrientes alternat
 * **Chakras y esoterismo.** En algunas lecturas, el cobre se asocia al plexo solar (tercer chakra) y a la voluntad; la espiral se invoca como figura de protección y de "absorción" de vibraciones densas.
 
 Estas interpretaciones comparten un rasgo: toman una propiedad **real** del metal (conductividad, acción sobre superficies) y la **proyectan** sobre un plano energético que la ciencia convencional no reconoce.
-
----
-
-## 7. La mirada científica y psicológica
-
-¿Por qué persiste el uso de la espiral de cobre si no "absorbe" la envidia? La investigación sobre creencias populares aporta varias explicaciones sólidas:
-
-* **Función de control social y regulación de la envidia.** Etnológicamente, el mal de ojo opera como un **mecanismo de control social**: en comunidades donde el éxito material puede generar celos, la creencia de que el envidioso "paga" por su mirada actúa como disuasivo y refuerza la cohesión grupal. Los amuletos materializan esa protección.
-* **Efecto placebo y reducción de la ansiedad.** Portar un amuleto protector reduce el miedo a la incertidumbre y mitiga la ansiedad generada por la envidia percibida, otorgando al portador una **sensación de control y seguridad subjetiva** ([Placebo — Wikipedia](https://es.wikipedia.org/wiki/Placebo)). Este efecto psicológico es real, medible y, por sí mismo, beneficioso para el bienestar.
-* **Beneficio físico tangible (indirecto).** El contacto prolongado con cobre tiene un **efecto antimicrobiano real** sobre la superficie ([Efecto oligodinámico — Wikipedia](https://en.wikipedia.org/wiki/Oligodynamic_effect); [PubMed](https://pubmed.ncbi.nlm.nih.gov/20102527/)). Aunque no "cura" la envidia, un objeto que reduce la carga microbiana de la piel tiene un efecto higiénico genuino.
-* **No sustituye a la medicina.** Si el malestar asociado a un "mal de ojo" es persistente (ansiedad clínica, síntomas físicos, insomnio), la vía adecuada es la **atención médica o psicológica**, no únicamente el amuleto.
 
 ---
 
