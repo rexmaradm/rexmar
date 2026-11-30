@@ -40,6 +40,10 @@ Debe colocarse en un recipiente. bote con sal gruesa (dos cucharadas) y agua sin
 Debe colocarse en el suelo detrás de la puerta de entrada, para proteger el medio ambiente, residencia, comercio y negocios, para protección de las personas que trabajan o viven allí. 
 Cambiar el agua y la sal cuando el color sea verde azulado + o – 15 días. La espiral debe limpiarse con una fresa o lija . Rehacer el proceso..
 
+>**Incluye: Espiral de cobre.** 
+  
+>**No incluye: frasco de vidrio, sal ni agua.**
+
 ## Análisis antropológico, histórico y científico del uso de la espiral de cobre como amuleto protector frente a las envidias y el mal de ojo: sus raíces apotrópicas, el simbolismo de la espiral y lo que la ciencia y la tradición alternativa dicen sobre el metal.
 
 El **mal de ojo** (*malus oculus* o *fascinatio* en latín, *banausía* en griego, *nazar* en turco) es una de las creencias populares más antiguas y transversales de la humanidad. Documentada desde el Mediterráneo clásico hasta América Latina, el Oriente Próximo y Europa del Este, sostiene que una mirada cargada de envidia, celos o mala voluntad puede proyectar una influencia dañina que provoca malestar, mala suerte o decaimiento físico en la persona que la recibe ([Mal de ojo — Wikipedia](https://es.wikipedia.org/wiki/Mal_de_ojo)).
