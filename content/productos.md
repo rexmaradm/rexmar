@@ -62,6 +62,10 @@ tags = ["rexmar", "agua de mar", "Perú", "biología", "salud", "ciencia"]
 
 ## Cobre RexCobre
 
+- NUEVO Espiral de cobre calibre 10 AWG para absorber envidia/mal de ojo /etc info: https://th.org.pe/espiral
+
+- Kit Egipcio de puesta a tierra para calzado calibre 14 AWG  info: https://th.org.pe/tierra
+
 - Trisquel tensorial de cobre puro calibre 18 AWG info: https://th.org.pe/t
 
 - Trisquel de cobre puro calibre 10 AWG info: https://th.org.pe/t
