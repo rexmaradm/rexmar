@@ -9,7 +9,7 @@ Rex Mar Agua de Mar
 <style>
 .rexmar-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   gap: 10px;
   width: 100%;
 }
@@ -29,6 +29,8 @@ Rex Mar Agua de Mar
   <a href="/home/formas-de-uso-y-tips/calculadora2/"><img decoding="async" src="/images/calculadora.png" alt="Calculadora Isotónica gratuita" /></a>
   <a href="/home/formas-de-uso-y-tips/equilibrio-electrolitico-y-adm/"><img decoding="async" src="/images/porqueisotonizar.png" alt="Por qué isotonizar" /></a>
   <a href="/bajarinf/" target="_blank"><img decoding="async" src="/images/bajarinforme.png" alt="Bajar informe" /></a>
+  <a href="/imc/" target="_blank"><img decoding="async" src="/images/imc.png" alt="Calcule su IMC gratis" /></a>
+  
 </div>
 
 Agua de Mar RexMar es una fuente natural de vitaminas, minerales, oligoelementos, ácidos nucleicos, aminoácidos esenciales, proteínas, grasas, hidratos de carbono, zooplancton y fitoplancton.
