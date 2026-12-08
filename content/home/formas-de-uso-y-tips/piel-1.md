@@ -3,7 +3,7 @@ title = "La Piel y el Agua de Mar: Propiedades, Tratamientos y Protocolos con So
 description = "Guía completa basada en evidencia científica y medicina integrativa sobre el uso del agua de mar (hipertónica e isotónica) para el cuidado de la piel, la reparación de la barrera cutánea y el tratamiento de afecciones dermatológicas."
 date = "2026-12-08"
 author = "legar"
-aliases = ["/"]
+aliases = ["/piel1"]
 
 [taxonomies]
 
