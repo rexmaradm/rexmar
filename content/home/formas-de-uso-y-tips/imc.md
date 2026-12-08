@@ -1,6 +1,6 @@
 +++
-title = "Calculadora Índice de masa muscular"
-description = "Calculadora Índice de masa muscular by RexMar thanks to Qwen"
+title = "Calculadora Índice de masa corporal"
+description = "Calculadora Índice de masa corporal by RexMar thanks to Qwen"
 date = "2026-12-08"
 author = "legar"
 aliases = ["/imc"]
