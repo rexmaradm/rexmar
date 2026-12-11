@@ -7,7 +7,6 @@ aliases = ["/leng1"]
 
 [taxonomies]
 
-tags = ["rexmar", "agua de mar", "Perú",lengua", "glositis", "aftas",  "biología", "salud", "ciencia"]
 +++
 
 +++
