@@ -10,9 +10,17 @@ aliases = ["/gafas"]
 tags = ["rexmar", "agua de mar", "Perú"  ,"tensor glasses", "gafas tensoras", "campos de torsión", "realidad aumentada " , "bioener",  "biología", "salud", "ciencia"]
 +++
 
+# Gafas de cobre tensor, de geometría sagrada para meditación y vida consciente
+
 ## 1. Introducción: ¿Qué son los Tensor Glasses?
 
+### Ya disponible en RexMar/RexCobre [pídalo aquí](/contacto) { .destacado }  
+
 ![gafas 1](/images/gafas1.jpg)
+![gafas 2](/images/gafas2.jpg)
+![gafas 3](/images/gafas3.jpg)
+![gafas 4](/images/gafas4.jpg)
+![gafas 5](/images/gafas5.jpg)
 
 El concepto de **Tensor Glasses** (o gafas tensoras) abarca dos realidades dentro del ecosistema tecnológico actual. En el ámbito de la **biofísica alternativa y la radiónica**, se refiere a monturas o accesorios diseñados con bobinas tensoras geométricas para la armonización energética y el alivio de la fatiga visual. Por otro lado, en la **ingeniería de hardware y computación espacial**, las "Tensor Glasses" conceptualizan la evolución de las gafas de Realidad Aumentada (AR) equipadas con unidades de procesamiento neuronal (NPU) capaces de manejar estructuras de datos multidimensionales (tensores) en tiempo real.
 
