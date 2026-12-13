@@ -21,6 +21,14 @@ tags = ["rexmar", "agua de mar", "Perú"  ,"tensor glasses", "gafas tensoras", "
 ![gafas 3](/images/gafas3.jpg)
 ![gafas 4](/images/gafas4.jpg)
 ![gafas 5](/images/gafas5.jpg)
+![gafas 5](/images/gafas6.jpg)
+![gafas 5](/images/gafas7.jpg)
+![gafas 5](/images/gafas8.jpg)
+
+<video controls width="66%">
+  <source src="/images/gafas9.mp4" type="video/mp4">
+  Tu navegador no soporta video HTML5.
+</video>
 
 El concepto de **Tensor Glasses** (o gafas tensoras) abarca dos realidades dentro del ecosistema tecnológico actual. En el ámbito de la **biofísica alternativa y la radiónica**, se refiere a monturas o accesorios diseñados con bobinas tensoras geométricas para la armonización energética y el alivio de la fatiga visual. Por otro lado, en la **ingeniería de hardware y computación espacial**, las "Tensor Glasses" conceptualizan la evolución de las gafas de Realidad Aumentada (AR) equipadas con unidades de procesamiento neuronal (NPU) capaces de manejar estructuras de datos multidimensionales (tensores) en tiempo real.
 
@@ -86,9 +94,8 @@ Para profundizar en los fundamentos teóricos y tecnológicos que rodean a estos
 
 Los **Tensor Glasses** ilustran un punto de convergencia interesante: por un lado, reflejan la búsqueda de soluciones holísticas y bioenergéticas para mitigar el estrés digital en la medicina alternativa; por otro, anticipan el futuro de la computación espacial y la interacción inteligente con datos multidimensionales. Su valor reside en su capacidad para transformar, desde distintos paradigmas, la forma en que experimentamos e interactuamos a través de nuestra visión.
 
-
 <div align="center">
 
-[ir a Inicio](/)
+[Ver más prod. de Cobre](/rexcobre-artesanias/) - [ir a Inicio](/)
 
 </div>
