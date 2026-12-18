@@ -32,7 +32,7 @@ tags = ["colofon", "colophon", "rexmar", "agua de mar", "Perú", "biología", "s
 
 ### Internet  Min, falkon, firefox, filezilla  (actual), Helium (actual), ungoogled-chromium, chromium, KDE Connect,  qbittorrent  (actual),  Brave origin,  Telegram  (actual), whatsapp  (actual), cloudflare (actual), MDM (actual).
 
-### IA  Qwen (actual), FreeLLMAPI (actual), deepseek  (actual),  perplexity  (actual), claude.ai  (actual), consensus  (actual), cohere  (actual), gemini  (actual), brave  (actual), ollama (actual), ChatGPT (actual).
+### IA  Qwen (actual), FreeLLMAPI (actual), deepseek  (actual),  perplexity  (actual), claude.ai  (actual), consensus  (actual), cohere  (actual), gemini  (actual), brave  (actual), ollama (actual), ChatGPT (actual), Gemini (actual)
 
 ### y una gran disculpa para todos los que uso o he usado pero olvidé incluirlos 
 
