@@ -1,6 +1,6 @@
 +++
 title = "Huesos y agua de mar: una visión general de la terapéutica natural con agua de mar isotónica e hipertónica"
-description = ""Huesos y agua de mar: una visión general de la terapéutica natural con agua de mar isotónica e hipertónica RexMar"
+description = "Huesos y agua de mar: una visión general de la terapéutica natural con agua de mar isotónica e hipertónica RexMar"
 date = "2026-12-21"
 author = "legar"
 aliases = ["/hues1"]
