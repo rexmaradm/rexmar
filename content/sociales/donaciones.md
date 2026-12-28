@@ -397,6 +397,10 @@ tags = ["rexmar", "agua de mar", "Perú", "biología", "salud", "ciencia"]
 
 ![Donación ](/images/donac/18-12-26.Solange.jpg)
 
+## Donación para Solange Espinoza - 28/12/2026
+
+![Donación ](/images/donac/28-12-26.Solange.jpg)
+
 
 <div align="center">
 
